@@ -1,20 +1,6 @@
 [
   {
     "key": "janah",
-    "datetime": "2026-12-15T15:40:00.000Z",
-    "datetime_th": "15/12/2569 22:40:00",
-    "msl": 2.46,
-    "diff_wl_bank": 2.29
-  },
-  {
-    "key": "nathawi",
-    "datetime": "2026-12-15T15:40:00.000Z",
-    "datetime_th": "15/12/2569 22:40:00",
-    "msl": 20.52,
-    "diff_wl_bank": 2.19
-  },
-  {
-    "key": "janah",
     "datetime": "2026-12-16T07:20:00.000Z",
     "datetime_th": "16/12/2569 14:20:00",
     "msl": 2.4,
@@ -278,5 +264,19 @@
     "datetime_th": "20/12/2569 08:40:00",
     "msl": 20.68,
     "diff_wl_bank": 2.03
+  },
+  {
+    "key": "janah",
+    "datetime": "2026-12-20T07:20:00.000Z",
+    "datetime_th": "20/12/2569 14:20:00",
+    "msl": 2.29,
+    "diff_wl_bank": 2.46
+  },
+  {
+    "key": "nathawi",
+    "datetime": "2026-12-20T07:20:00.000Z",
+    "datetime_th": "20/12/2569 14:20:00",
+    "msl": 20.37,
+    "diff_wl_bank": 2.34
   }
 ]
