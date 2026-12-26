@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T00:34:23.672Z",
-  "generated_at_th": "26/12/2569 07:34:23",
+  "generated_at": "2026-12-26T06:39:33.447Z",
+  "generated_at_th": "26/12/2569 13:39:33",
   "location": {
     "name": "ต.ขุนตัดหวาย อ.จะนะ จ.สงขลา",
     "lat": 6.7936,
@@ -16,50 +16,50 @@
   },
   "forecast_24h": {
     "by_source": {
-      "ecmwf": 12.8,
-      "gfs": 7.9,
-      "metno": 9.4
+      "ecmwf": 8.3,
+      "gfs": 0.4,
+      "metno": 5.3
     },
     "models": {
       "ecmwf": "ecmwf_ifs025",
       "gfs": "gfs_seamless",
       "metno": "MET Norway locationforecast"
     },
-    "consensus_mm": 10,
-    "min_mm": 7.9,
-    "max_mm": 12.8,
-    "chosen_mm": 10,
-    "agreement": "สอดคล้องกันดี (ช่วง 4.9 มม.)",
+    "consensus_mm": 4.7,
+    "min_mm": 0.4,
+    "max_mm": 8.3,
+    "chosen_mm": 4.7,
+    "agreement": "สอดคล้องกันดี (ช่วง 7.9 มม.)",
     "source_count": 3
   },
   "forecast_6h": {
     "by_source": {
-      "ecmwf": 8.6,
-      "gfs": 7.1,
-      "metno": 7.8
+      "ecmwf": 4.8,
+      "gfs": 0.3,
+      "metno": 2.8
     },
-    "max_mm": 8.6
+    "max_mm": 4.8
   },
   "rain_observed": {
     "janah": {
-      "max_mm": 13.5,
-      "max_station": "บ้านบ่อต้นแซะ",
-      "max_rain_1h": null,
-      "avg_mm": 8.1,
-      "datetime": "2026-12-26 06:00",
-      "age_hours": 1.6,
+      "max_mm": 37.2,
+      "max_station": "จะนะ",
+      "max_rain_1h": 0.6,
+      "avg_mm": 22.1,
+      "datetime": "2026-12-26 13:00",
+      "age_hours": 0.7,
       "station_count": 5,
       "stations": [
         {
-          "station_id": 1123670,
-          "station_code": "STN2058",
-          "name": "บ้านบ่อต้นแซะ",
+          "station_id": 849,
+          "station_code": "JNA001",
+          "name": "จะนะ",
           "tambon": "บ้านนา",
-          "lat": 6.897362,
-          "lon": 100.77132,
-          "rain_1h": null,
-          "rain_24h": 13.5,
-          "datetime": "2026-12-26 06:00"
+          "lat": 6.916742,
+          "lon": 100.72962,
+          "rain_1h": 0.6,
+          "rain_24h": 37.2,
+          "datetime": "2026-12-26 13:00"
         },
         {
           "station_id": 2008,
@@ -69,19 +69,19 @@
           "lat": 6.919856,
           "lon": 100.643306,
           "rain_1h": null,
-          "rain_24h": 11,
-          "datetime": "2026-12-26 06:00"
+          "rain_24h": 28.5,
+          "datetime": "2026-12-26 12:00"
         },
         {
-          "station_id": 849,
-          "station_code": "JNA001",
-          "name": "จะนะ",
+          "station_id": 1123670,
+          "station_code": "STN2058",
+          "name": "บ้านบ่อต้นแซะ",
           "tambon": "บ้านนา",
-          "lat": 6.916742,
-          "lon": 100.72962,
-          "rain_1h": 0.6,
-          "rain_24h": 10.6,
-          "datetime": "2026-12-26 07:00"
+          "lat": 6.897362,
+          "lon": 100.77132,
+          "rain_1h": null,
+          "rain_24h": 28.5,
+          "datetime": "2026-12-26 12:00"
         },
         {
           "station_id": 2011,
@@ -91,8 +91,8 @@
           "lat": 6.833787,
           "lon": 100.617833,
           "rain_1h": null,
-          "rain_24h": 5.5,
-          "datetime": "2026-12-26 06:00"
+          "rain_24h": 16.5,
+          "datetime": "2026-12-26 12:00"
         },
         {
           "station_id": 1119612,
@@ -103,73 +103,29 @@
           "lon": 100.811922,
           "rain_1h": null,
           "rain_24h": 0,
-          "datetime": "2026-12-26 06:50"
+          "datetime": "2026-12-26 12:50"
         }
       ]
     },
     "nathawi": {
-      "max_mm": 2,
-      "max_station": "บ้านเขานา",
+      "max_mm": 13.5,
+      "max_station": "บ้านทุ่งลัง",
       "max_rain_1h": null,
-      "avg_mm": 0.4,
-      "datetime": "2026-12-26 06:00",
-      "age_hours": 1.6,
+      "avg_mm": 4,
+      "datetime": "2026-12-26 12:00",
+      "age_hours": 1.7,
       "station_count": 12,
       "stations": [
         {
-          "station_id": 2009,
-          "station_code": "STN0708",
-          "name": "บ้านเขานา",
-          "tambon": "คลองทราย",
-          "lat": 6.788918,
-          "lon": 100.625724,
+          "station_id": 1080896,
+          "station_code": "STN1607",
+          "name": "บ้านทุ่งลัง",
+          "tambon": "สะท้อน",
+          "lat": 6.547067,
+          "lon": 100.734004,
           "rain_1h": null,
-          "rain_24h": 2,
-          "datetime": "2026-12-26 06:00"
-        },
-        {
-          "station_id": 1080973,
-          "station_code": "STN1684",
-          "name": "บ้านวังใหญ่",
-          "tambon": "นาทวี",
-          "lat": 6.705379,
-          "lon": 100.742996,
-          "rain_1h": null,
-          "rain_24h": 1,
-          "datetime": "2026-12-26 06:00"
-        },
-        {
-          "station_id": 2012,
-          "station_code": "STN0845",
-          "name": "บ้านตลาดนาทวี",
-          "tambon": "นาทวี",
-          "lat": 6.741373,
-          "lon": 100.694815,
-          "rain_1h": null,
-          "rain_24h": 0.5,
-          "datetime": "2026-12-26 06:00"
-        },
-        {
-          "station_id": 2013,
-          "station_code": "STN0505",
-          "name": "บ้านคลองทุเรียน",
-          "tambon": "นาทวี",
-          "lat": 6.732478,
-          "lon": 100.800317,
-          "rain_1h": null,
-          "rain_24h": 0.5,
-          "datetime": "2026-12-26 06:00"
-        },
-        {
-          "station_id": 15938388,
-          "station_code": "HDY002",
-          "name": "สะพานผูกประดู่",
-          "tambon": "ปลักหนู",
-          "lat": 6.684695,
-          "lon": 100.68691,
-          "rain_1h": 0,
-          "rain_24h": 0.2,
-          "datetime": "2026-12-26 07:00"
+          "rain_24h": 13.5,
+          "datetime": "2026-12-26 12:00"
         },
         {
           "station_id": 2016,
@@ -179,19 +135,30 @@
           "lat": 6.487867,
           "lon": 100.672471,
           "rain_1h": null,
-          "rain_24h": 0,
-          "datetime": "2026-12-26 06:00"
+          "rain_24h": 7,
+          "datetime": "2026-12-26 12:00"
         },
         {
-          "station_id": 2014,
-          "station_code": "STN0507",
-          "name": "บ้านคอก-วังไทร",
-          "tambon": "ทับช้าง",
-          "lat": 6.585939,
-          "lon": 100.672797,
+          "station_id": 2009,
+          "station_code": "STN0708",
+          "name": "บ้านเขานา",
+          "tambon": "คลองทราย",
+          "lat": 6.788918,
+          "lon": 100.625724,
           "rain_1h": null,
-          "rain_24h": 0,
-          "datetime": "2026-12-26 06:00"
+          "rain_24h": 6,
+          "datetime": "2026-12-26 12:00"
+        },
+        {
+          "station_id": 850,
+          "station_code": "JNA002",
+          "name": "นาทวี",
+          "tambon": "นาทวี",
+          "lat": 6.738124,
+          "lon": 100.69319,
+          "rain_1h": 3.8,
+          "rain_24h": 3.8,
+          "datetime": "2026-12-26 13:00"
         },
         {
           "station_id": 1080981,
@@ -201,30 +168,63 @@
           "lat": 6.696497,
           "lon": 100.586443,
           "rain_1h": null,
-          "rain_24h": 0,
-          "datetime": "2026-12-26 06:00"
+          "rain_24h": 3.5,
+          "datetime": "2026-12-26 12:00"
         },
         {
-          "station_id": 1081003,
-          "station_code": "STN1714",
-          "name": "บ้านคลองไข่มุก",
-          "tambon": "คลองกวาง",
-          "lat": 6.640181,
-          "lon": 100.619208,
+          "station_id": 2014,
+          "station_code": "STN0507",
+          "name": "บ้านคอก-วังไทร",
+          "tambon": "ทับช้าง",
+          "lat": 6.585939,
+          "lon": 100.672797,
           "rain_1h": null,
-          "rain_24h": 0,
-          "datetime": "2026-12-26 06:00"
+          "rain_24h": 3.5,
+          "datetime": "2026-12-26 12:00"
         },
         {
-          "station_id": 850,
-          "station_code": "JNA002",
-          "name": "นาทวี",
+          "station_id": 1080973,
+          "station_code": "STN1684",
+          "name": "บ้านวังใหญ่",
           "tambon": "นาทวี",
-          "lat": 6.738124,
-          "lon": 100.69319,
-          "rain_1h": 0,
-          "rain_24h": 0,
-          "datetime": "2026-12-26 07:00"
+          "lat": 6.705379,
+          "lon": 100.742996,
+          "rain_1h": null,
+          "rain_24h": 2.5,
+          "datetime": "2026-12-26 12:00"
+        },
+        {
+          "station_id": 2013,
+          "station_code": "STN0505",
+          "name": "บ้านคลองทุเรียน",
+          "tambon": "นาทวี",
+          "lat": 6.732478,
+          "lon": 100.800317,
+          "rain_1h": null,
+          "rain_24h": 2,
+          "datetime": "2026-12-26 12:00"
+        },
+        {
+          "station_id": 15938388,
+          "station_code": "HDY002",
+          "name": "สะพานผูกประดู่",
+          "tambon": "ปลักหนู",
+          "lat": 6.684695,
+          "lon": 100.68691,
+          "rain_1h": 1.2,
+          "rain_24h": 2,
+          "datetime": "2026-12-26 13:00"
+        },
+        {
+          "station_id": 2012,
+          "station_code": "STN0845",
+          "name": "บ้านตลาดนาทวี",
+          "tambon": "นาทวี",
+          "lat": 6.741373,
+          "lon": 100.694815,
+          "rain_1h": null,
+          "rain_24h": 2,
+          "datetime": "2026-12-26 12:00"
         },
         {
           "station_id": 1080980,
@@ -234,19 +234,19 @@
           "lat": 6.644711,
           "lon": 100.734254,
           "rain_1h": null,
-          "rain_24h": 0,
-          "datetime": "2026-12-26 06:00"
+          "rain_24h": 1.5,
+          "datetime": "2026-12-26 12:00"
         },
         {
-          "station_id": 1080896,
-          "station_code": "STN1607",
-          "name": "บ้านทุ่งลัง",
-          "tambon": "สะท้อน",
-          "lat": 6.547067,
-          "lon": 100.734004,
+          "station_id": 1081003,
+          "station_code": "STN1714",
+          "name": "บ้านคลองไข่มุก",
+          "tambon": "คลองกวาง",
+          "lat": 6.640181,
+          "lon": 100.619208,
           "rain_1h": null,
-          "rain_24h": 0,
-          "datetime": "2026-12-26 06:00"
+          "rain_24h": 1,
+          "datetime": "2026-12-26 12:00"
         }
       ]
     }
@@ -254,57 +254,57 @@
   "waterlevel": {
     "janah": {
       "station": "จะนะ",
-      "waterlevel_msl": 2.33,
-      "waterlevel_msl_previous": 2.32,
+      "waterlevel_msl": 2.63,
+      "waterlevel_msl_previous": 2.63,
       "min_bank": 4.75,
-      "diff_wl_bank": 2.42,
+      "diff_wl_bank": 2.12,
       "situation_level": 1,
-      "datetime": "2026-12-26 07:20",
-      "age_hours": 0.2,
+      "datetime": "2026-12-26 13:20",
+      "age_hours": 0.3,
       "rise": {
-        "trend": "ลดลง",
-        "detail": "ลดลง -0.23 ม. ในช่วง ~4 ชม. (จาก 26/12 03:20 น. ที่ 2.56 ม.รทก. → ปัจจุบัน 2.33 ม.รทก.)",
+        "trend": "สูงขึ้น",
+        "detail": "สูงขึ้น +0.3 ม. ในช่วง ~6 ชม. (จาก 26/12 07:20 น. ที่ 2.33 ม.รทก. → ปัจจุบัน 2.63 ม.รทก.)",
         "since_prev": {
-          "delta_m": -0.23,
-          "from_datetime_th": "26/12 03:20"
+          "delta_m": 0.3,
+          "from_datetime_th": "26/12 07:20"
         },
         "changes": {
           "1h": null,
           "3h": null,
           "6h": {
-            "delta_m": -0.23,
-            "over_hours": 4,
-            "from_datetime": "2026-12-25T20:20:00.000Z",
-            "from_datetime_th": "26/12 03:20",
-            "from_msl": 2.56
+            "delta_m": 0.3,
+            "over_hours": 6,
+            "from_datetime": "2026-12-26T00:20:00.000Z",
+            "from_datetime_th": "26/12 07:20",
+            "from_msl": 2.33
           }
         }
       }
     },
     "nathawi": {
       "station": "นาทวี",
-      "waterlevel_msl": 20.18,
-      "waterlevel_msl_previous": 20.18,
+      "waterlevel_msl": 20.23,
+      "waterlevel_msl_previous": 20.23,
       "min_bank": 22.71,
-      "diff_wl_bank": 2.53,
+      "diff_wl_bank": 2.48,
       "situation_level": 3,
-      "datetime": "2026-12-26 07:20",
-      "age_hours": 0.2,
+      "datetime": "2026-12-26 13:20",
+      "age_hours": 0.3,
       "rise": {
-        "trend": "ทรงตัว",
-        "detail": "ทรงตัว 0 ม. ในช่วง ~4 ชม. (จาก 26/12 03:20 น. ที่ 20.18 ม.รทก. → ปัจจุบัน 20.18 ม.รทก.)",
+        "trend": "สูงขึ้น",
+        "detail": "สูงขึ้น +0.05 ม. ในช่วง ~6 ชม. (จาก 26/12 07:20 น. ที่ 20.18 ม.รทก. → ปัจจุบัน 20.23 ม.รทก.)",
         "since_prev": {
-          "delta_m": 0,
-          "from_datetime_th": "26/12 03:20"
+          "delta_m": 0.05,
+          "from_datetime_th": "26/12 07:20"
         },
         "changes": {
           "1h": null,
           "3h": null,
           "6h": {
-            "delta_m": 0,
-            "over_hours": 4,
-            "from_datetime": "2026-12-25T20:20:00.000Z",
-            "from_datetime_th": "26/12 03:20",
+            "delta_m": 0.05,
+            "over_hours": 6,
+            "from_datetime": "2026-12-26T00:20:00.000Z",
+            "from_datetime_th": "26/12 07:20",
             "from_msl": 20.18
           }
         }
@@ -312,22 +312,23 @@
     }
   },
   "risk": {
-    "level": "ปกติ",
-    "level_code": "normal",
-    "level_index": 0,
+    "level": "เฝ้าระวัง",
+    "level_code": "watch",
+    "level_index": 1,
     "insufficient_data": false,
-    "score": 21.5,
+    "score": 41,
     "data_fresh": true,
     "forecast_level": "ปกติ",
-    "observed_level": "ปกติ",
+    "observed_level": "เฝ้าระวัง",
     "waterlevel_level": "ปกติ",
     "canal_capacity_available": true,
     "reasons": [
-      "พยากรณ์ 24ชม. 10 มม. → ปกติ",
-      "ฝนจริงจะนะสูงสุด 13.5 มม. (บ้านบ่อต้นแซะ, เก่า 1.6 ชม.)",
-      "ฝนจริงนาทวีสูงสุด 2 มม. (บ้านเขานา, เก่า 1.6 ชม.)",
-      "คลองจะนะเหลือถึงตลิ่ง 2.42 ม. (เก่า 0.2 ชม.) — ลดลง -0.23 ม. ในช่วง ~4 ชม. (จาก 26/12 03:20 น. ที่ 2.56 ม.รทก. → ปัจจุบัน 2.33 ม.รทก.)",
-      "คลองนาทวีเหลือถึงตลิ่ง 2.53 ม. (เก่า 0.2 ชม.) — ทรงตัว 0 ม. ในช่วง ~4 ชม. (จาก 26/12 03:20 น. ที่ 20.18 ม.รทก. → ปัจจุบัน 20.18 ม.รทก.)"
+      "พยากรณ์ 24ชม. 4.7 มม. → ปกติ",
+      "ฝนจริงจะนะสูงสุด 37.2 มม. (จะนะ, เก่า 0.7 ชม.)",
+      "ฝนจริงนาทวีสูงสุด 13.5 มม. (บ้านทุ่งลัง, เก่า 1.7 ชม.)",
+      "คลองจะนะเหลือถึงตลิ่ง 2.12 ม. (เก่า 0.3 ชม.) — ⬆ สูงขึ้น +0.3 ม. ในช่วง ~6 ชม. (จาก 26/12 07:20 น. ที่ 2.33 ม.รทก. → ปัจจุบัน 2.63 ม.รทก.)",
+      "คลองนาทวีเหลือถึงตลิ่ง 2.48 ม. (เก่า 0.3 ชม.) — ⬆ สูงขึ้น +0.05 ม. ในช่วง ~6 ชม. (จาก 26/12 07:20 น. ที่ 20.18 ม.รทก. → ปัจจุบัน 20.23 ม.รทก.)",
+      "ข้อมูลน้ำคลองทั้งสองแห่งล่าสุดเหลือถึงตลิ่งอย่างน้อย 1.5 ม. ยังมีระยะรับน้ำ: ให้เฝ้าระวังฝนและติดตามระดับน้ำ ไม่ยกระดับจากปริมาณฝนเพียงอย่างเดียว"
     ],
     "note": "ประเมินจากตัวเลข 3 เกณฑ์เท่านั้น — ยังต้องพิจารณาประกาศทางการ (TMD/สทนช./ปภ./ผู้ว่าฯ) ประกอบ ซึ่งไฟล์นี้ไม่ได้ดึงอัตโนมัติ. ไม่ใช่การเตือนภัยอย่างเป็นทางการ"
   },
@@ -336,6 +337,9 @@
     "water_level": "ปกติ",
     "escalated": false,
     "sent": false,
-    "lines": []
+    "lines": [
+      "คลองจะนะ: เหลือถึงตลิ่ง 2.12 ม. (ปกติ) | สูงขึ้น +0.3 ม. ในช่วง ~6 ชม. (จาก 26/12 07:20 น. ที่ 2.33 ม.รทก. → ปัจจุบัน 2.63 ม.รทก.)",
+      "คลองนาทวี: เหลือถึงตลิ่ง 2.48 ม. (ปกติ) | สูงขึ้น +0.05 ม. ในช่วง ~6 ชม. (จาก 26/12 07:20 น. ที่ 20.18 ม.รทก. → ปัจจุบัน 20.23 ม.รทก.)"
+    ]
   }
 }
